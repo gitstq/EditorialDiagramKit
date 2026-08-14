@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SWOT Analysis — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --rule:#e4e0d8; --muted:#8a857c; --good:#1f6f5c; --warn:#8a6d1f; --bad:#a83a2e;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:960px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:40px;max-width:60ch;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .quad{border:1px solid var(--rule);padding:22px;background:#fff;}
+  .quad h3{font-family:Georgia,"Times New Roman",serif;font-size:18px;font-weight:400;margin-bottom:4px;display:flex;align-items:center;gap:10px;}
+  .quad .tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:2px 8px;border-radius:999px;}
+  .quad p{font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px;}
+  .q-s .tag{background:#e6f0ec;color:var(--good);}
+  .q-w .tag{background:#f6f1e3;color:var(--warn);}
+  .q-o .tag{background:#e6f0ec;color:var(--good);}
+  .q-t .tag{background:#f6e7e4;color:var(--bad);}
+  .foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+  @media(max-width:720px){.grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">SWOT Analysis</div>
+    <h1>Open-Source Diagram Kit</h1>
+    <p class="lede">An honest internal assessment of the project's position, strengths, and the risks ahead.</p>
+    <div class="grid">
+      <div class="quad q-s"><h3>Strengths <span class="tag">Internal</span></h3><p>Zero dependencies, pixel-perfect output, and a design language that stands apart from generic tooling.</p></div>
+      <div class="quad q-w"><h3>Weaknesses <span class="tag">Internal</span></h3><p>Manual SVG authoring is slower to produce at scale, and the template count is still modest.</p></div>
+      <div class="quad q-o"><h3>Opportunities <span class="tag">External</span></h3><p>AI coding agents increasingly need deterministic, high-quality visual output — a growing demand.</p></div>
+      <div class="quad q-t"><h3>Threats <span class="tag">External</span></h3><p>Mature diagram libraries and native agent rendering could reduce the need for hand-crafted templates.</p></div>
+    </div>
+    <div class="foot"><span>EditorialDiagramKit · Template 09</span><span>2 internal · 2 external</span></div>
+  </div>
+</body>
+</html>

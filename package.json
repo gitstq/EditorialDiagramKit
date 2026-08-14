@@ -1,0 +1,40 @@
+{
+  "name": "editorial-diagram-kit",
+  "version": "1.0.0",
+  "description": "A curated collection of editorial-grade, self-contained HTML+SVG diagram templates for AI coding agents and developers. Zero dependencies, zero external assets.",
+  "type": "module",
+  "bin": {
+    "edk": "./cli/edk.mjs"
+  },
+  "main": "./cli/edk.mjs",
+  "scripts": {
+    "start": "node ./cli/edk.mjs serve",
+    "list": "node ./cli/edk.mjs list",
+    "copy": "node ./cli/edk.mjs copy",
+    "preview": "node ./cli/edk.mjs serve",
+    "test": "node ./test/run-tests.mjs"
+  },
+  "keywords": [
+    "diagram",
+    "svg",
+    "html",
+    "editorial",
+    "templates",
+    "claude-code",
+    "ai-agent",
+    "visualization",
+    "infographic",
+    "design"
+  ],
+  "author": "gitstq",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "templates",
+    "cli",
+    "docs",
+    "index.html"
+  ]
+}

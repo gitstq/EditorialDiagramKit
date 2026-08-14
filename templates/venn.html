@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Venn Diagram — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --a:#3554a8; --b:#b4532a; --rule:#e4e0d8; --muted:#8a857c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:900px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:20px;max-width:60ch;}
+  .diagram{display:flex;align-items:center;justify-content:center;padding:20px 0 8px;}
+  svg{width:100%;max-width:560px;height:auto;}
+  .legend{display:flex;justify-content:center;gap:32px;font-size:13px;color:var(--muted);}
+  .legend span{display:inline-flex;align-items:center;gap:8px;}
+  .dot{width:10px;height:10px;border-radius:50%;display:inline-block;}
+  .foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">Venn Diagram</div>
+    <h1>What Makes a Great Diagram</h1>
+    <p class="lede">The overlap of clarity, craft, and context — where all three meet, diagrams become editorial.</p>
+    <div class="diagram">
+      <svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Venn diagram of Clarity, Craft, and Context">
+        <circle cx="205" cy="190" r="120" fill="#3554a8" fill-opacity="0.16" stroke="#3554a8" stroke-width="2"/>
+        <circle cx="355" cy="190" r="120" fill="#b4532a" fill-opacity="0.16" stroke="#b4532a" stroke-width="2"/>
+        <circle cx="280" cy="120" r="120" fill="#1f6f5c" fill-opacity="0.16" stroke="#1f6f5c" stroke-width="2"/>
+        <text x="150" y="250" font-family="Georgia,serif" font-size="17" fill="#3554a8" text-anchor="middle">Clarity</text>
+        <text x="410" y="250" font-family="Georgia,serif" font-size="17" fill="#b4532a" text-anchor="middle">Craft</text>
+        <text x="280" y="45" font-family="Georgia,serif" font-size="17" fill="#1f6f5c" text-anchor="middle">Context</text>
+        <text x="280" y="150" font-family="Georgia,serif" font-size="14" fill="#1a1a1a" text-anchor="middle" font-weight="600">Editorial</text>
+        <text x="280" y="170" font-family="Georgia,serif" font-size="12" fill="#555" text-anchor="middle">diagrams</text>
+        <text x="198" y="120" font-family="sans-serif" font-size="11" fill="#555" text-anchor="middle">Legible</text>
+        <text x="362" y="120" font-family="sans-serif" font-size="11" fill="#555" text-anchor="middle">Refined</text>
+      </svg>
+    </div>
+    <div class="legend">
+      <span><i class="dot" style="background:#3554a8;"></i>Clarity</span>
+      <span><i class="dot" style="background:#b4532a;"></i>Craft</span>
+      <span><i class="dot" style="background:#1f6f5c;"></i>Context</span>
+    </div>
+    <div class="foot"><span>EditorialDiagramKit · Template 06</span><span>3 sets · 1 intersection</span></div>
+  </div>
+</body>
+</html>

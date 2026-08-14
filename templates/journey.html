@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Journey — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --accent:#b4532a; --rule:#e4e0d8; --muted:#8a857c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:960px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:40px;max-width:60ch;}
+  .journey{display:grid;grid-template-columns:repeat(5,1fr);gap:0;}
+  .stage{padding:0 12px;text-align:center;position:relative;}
+  .stage:not(:last-child)::after{content:"→";position:absolute;right:-8px;top:28px;color:var(--rule);font-size:16px;}
+  .stage .dot{width:14px;height:14px;border-radius:50%;border:2px solid var(--accent);background:#fff;margin:0 auto 14px;}
+  .stage .dot.filled{background:var(--accent);}
+  .stage h3{font-family:Georgia,serif;font-size:15px;font-weight:400;margin-bottom:6px;}
+  .stage p{font-size:12px;color:var(--muted);line-height:1.55;}
+  .stage .feel{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-top:10px;}
+  .foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+  @media(max-width:760px){.journey{grid-template-columns:1fr;gap:18px;}.stage:not(:last-child)::after{content:"↓";right:auto;bottom:-14px;top:auto;left:50%;}}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">User Journey</div>
+    <h1>Onboarding Experience</h1>
+    <p class="lede">Five moments that define a new user's first encounter with the product.</p>
+    <div class="journey">
+      <div class="stage"><div class="dot filled"></div><h3>Discover</h3><p>Finds the project through search or a shared link.</p><div class="feel">Curious</div></div>
+      <div class="stage"><div class="dot filled"></div><h3>Explore</h3><p>Browses the gallery and opens a template.</p><div class="feel">Interested</div></div>
+      <div class="stage"><div class="dot filled"></div><h3>Try</h3><p>Edits the content and sees it render instantly.</p><div class="feel">Engaged</div></div>
+      <div class="stage"><div class="dot"></div><h3>Adopt</h3><p>Integrates a template into their workflow.</p><div class="feel">Confident</div></div>
+      <div class="stage"><div class="dot"></div><h3>Advocate</h3><p>Shares the result and contributes back.</p><div class="feel">Loyal</div></div>
+    </div>
+    <div class="foot"><span>EditorialDiagramKit · Template 17</span><span>5 stages · 1 journey</span></div>
+  </div>
+</body>
+</html>

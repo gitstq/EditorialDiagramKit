@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparison Table — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --accent:#b4532a; --rule:#e4e0d8; --muted:#8a857c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:960px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:40px;max-width:60ch;}
+  table{width:100%;border-collapse:collapse;}
+  thead th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:12px 16px;border-bottom:2px solid var(--ink);}
+  tbody td{padding:14px 16px;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.5;}
+  tbody td:first-child{font-weight:600;}
+  .check{color:var(--accent);}
+  .dash{color:var(--rule);}
+  .foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">Comparison Table</div>
+    <h1>Feature Comparison</h1>
+    <p class="lede">A side-by-side look at what each template offers, so you can pick the right starting point.</p>
+    <table>
+      <thead><tr><th>Feature</th><th>Matrix</th><th>Timeline</th><th>Flow</th><th>Org Chart</th><th>Venn</th></tr></thead>
+      <tbody>
+        <tr><td>Data-driven</td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="dash">—</span></td><td><span class="dash">—</span></td><td><span class="dash">—</span></td></tr>
+        <tr><td>Responsive</td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="check">✓</span></td></tr>
+        <tr><td>Print-friendly</td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="check">✓</span></td></tr>
+        <tr><td>Custom palette</td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="check">✓</span></td></tr>
+        <tr><td>Accessible</td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="check">✓</span></td><td><span class="dash">—</span></td><td><span class="check">✓</span></td></tr>
+        <tr><td>Dark mode</td><td><span class="dash">—</span></td><td><span class="dash">—</span></td><td><span class="dash">—</span></td><td><span class="dash">—</span></td><td><span class="dash">—</span></td></tr>
+      </tbody>
+    </table>
+    <div class="foot"><span>EditorialDiagramKit · Template 11</span><span>5 templates · 6 features</span></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bubble Chart — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --rule:#e4e0d8; --muted:#8a857c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:960px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:24px;max-width:60ch;}
+  .bubbles{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:20px;padding:20px 0;}
+  .bub{display:flex;align-items:center;justify-content:center;border-radius:50%;text-align:center;padding:14px;font-family:Georgia,serif;color:#fff;line-height:1.2;}
+  .bub .label{font-size:13px;font-weight:600;}
+  .bub .sub{font-size:11px;opacity:.85;}
+  .legend{display:flex;justify-content:center;gap:24px;font-size:12px;color:var(--muted);}
+  .legend span{display:flex;align-items:center;gap:6px;}
+  .legend .swatch{width:12px;height:12px;border-radius:50%;display:inline-block;}
+  .foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">Bubble Chart</div>
+    <h1>Community Engagement</h1>
+    <p class="lede">Relative activity across our channels — bubble size reflects weekly active participants.</p>
+    <div class="bubbles">
+      <div class="bub" style="width:120px;height:120px;background:#3554a8;"><div><div class="label">GitHub</div><div class="sub">2.4k</div></div></div>
+      <div class="bub" style="width:96px;height:96px;background:#b4532a;"><div><div class="label">Discord</div><div class="sub">1.1k</div></div></div>
+      <div class="bub" style="width:80px;height:80px;background:#1f6f5c;"><div><div class="label">Twitter</div><div class="sub">680</div></div></div>
+      <div class="bub" style="width:68px;height:68px;background:#8a4a8f;"><div><div class="label">Blog</div><div class="sub">420</div></div></div>
+      <div class="bub" style="width:56px;height:56px;background:#8a6d1f;"><div><div class="label">Reddit</div><div class="sub">190</div></div></div>
+    </div>
+    <div class="legend">
+      <span><span class="swatch" style="background:#3554a8;"></span>GitHub</span>
+      <span><span class="swatch" style="background:#b4532a;"></span>Discord</span>
+      <span><span class="swatch" style="background:#1f6f5c;"></span>Twitter</span>
+    </div>
+    <div class="foot"><span>EditorialDiagramKit · Template 12</span><span>5 channels · weekly active</span></div>
+  </div>
+</body>
+</html>

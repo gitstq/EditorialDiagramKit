@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Decision Tree — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --accent:#3554a8; --good:#1f6f5c; --rule:#e4e0d8; --muted:#8a857c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:960px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:40px;max-width:60ch;}
+  .tree{display:flex;flex-direction:column;align-items:center;}
+  .q{border:1px solid var(--rule);border-top:3px solid var(--accent);padding:14px 22px;background:#fff;text-align:center;}
+  .q h3{font-family:Georgia,serif;font-size:16px;font-weight:400;}
+  .vline{width:1px;height:24px;background:var(--rule);}
+  .split{display:flex;gap:60px;justify-content:center;}
+  .arm{display:flex;flex-direction:column;align-items:center;}
+  .arm .label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:10px;}
+  .arm .label.yes{color:var(--good);}
+  .leaf{border:1px solid var(--rule);padding:12px 20px;background:#fff;text-align:center;min-width:150px;}
+  .leaf h4{font-size:14px;font-weight:600;}
+  .leaf p{font-size:11px;color:var(--muted);margin-top:3px;}
+  .foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+  @media(max-width:720px){.split{flex-direction:column;gap:24px;}}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">Decision Tree</div>
+    <h1>Which Template Should You Use?</h1>
+    <p class="lede">A quick branching guide to choosing the right diagram for the message you want to carry.</p>
+    <div class="tree">
+      <div class="q"><h3>Is the message about time?</h3></div>
+      <div class="vline"></div>
+      <div class="split">
+        <div class="arm">
+          <div class="label yes">Yes</div>
+          <div class="leaf"><h4>Timeline</h4><p>Progress, history, or a roadmap</p></div>
+        </div>
+        <div class="arm">
+          <div class="label">No</div>
+          <div class="q" style="border-top-color:var(--ink);"><h3>Is it about trade-offs?</h3></div>
+          <div class="vline"></div>
+          <div class="split" style="gap:24px;">
+            <div class="arm">
+              <div class="label yes">Yes</div>
+              <div class="leaf"><h4>Matrix</h4><p>Compare options side by side</p></div>
+            </div>
+            <div class="arm">
+              <div class="label">No</div>
+              <div class="leaf"><h4>Flow</h4><p>Sequence or process</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span>EditorialDiagramKit · Template 16</span><span>3 decisions · 4 outcomes</span></div>
+  </div>
+</body>
+</html>

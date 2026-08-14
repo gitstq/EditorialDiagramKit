@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metrics Dashboard — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --accent:#1f6f5c; --rule:#e4e0d8; --muted:#8a857c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:960px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:40px;max-width:60ch;}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:26px;}
+  .card{border:1px solid var(--rule);padding:18px;}
+  .card .label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+  .card .value{font-family:Georgia,serif;font-size:34px;margin:8px 0 4px;}
+  .card .delta{font-size:12px;font-weight:600;}
+  .card .delta.up{color:var(--accent);}
+  .card .delta.down{color:#a83a2e;}
+  .chart{border:1px solid var(--rule);padding:22px;}
+  .chart .chead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px;}
+  .chart .chead h3{font-family:Georgia,serif;font-size:17px;font-weight:400;}
+  .chart .chead span{font-size:12px;color:var(--muted);}
+  .bars{display:flex;align-items:flex-end;gap:10px;height:160px;}
+  .bar{flex:1;background:var(--accent);opacity:.85;position:relative;}
+  .bar:nth-child(even){background:var(--ink);}
+  .bar .v{position:absolute;top:-22px;left:0;right:0;text-align:center;font-size:11px;color:var(--muted);}
+  .axis{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:8px;}
+  .foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+  @media(max-width:760px){.cards{grid-template-columns:1fr 1fr;}}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">Metrics Dashboard</div>
+    <h1>Monthly Overview</h1>
+    <p class="lede">The numbers that matter, at a glance, with a twelve-month trend underneath.</p>
+    <div class="cards">
+      <div class="card"><div class="label">Active Users</div><div class="value">48.2k</div><div class="delta up">▲ 12.4%</div></div>
+      <div class="card"><div class="label">Templates Used</div><div class="value">126k</div><div class="delta up">▲ 8.1%</div></div>
+      <div class="card"><div class="label">Conversion</div><div class="value">3.6%</div><div class="delta up">▲ 0.4pt</div></div>
+      <div class="card"><div class="label">Churn</div><div class="value">1.9%</div><div class="delta down">▼ 0.2pt</div></div>
+    </div>
+    <div class="chart">
+      <div class="chead"><h3>Template Usage</h3><span>Last 12 months</span></div>
+      <div class="bars">
+        <div class="bar" style="height:38%;"><span class="v">38</span></div>
+        <div class="bar" style="height:44%;"><span class="v">44</span></div>
+        <div class="bar" style="height:41%;"><span class="v">41</span></div>
+        <div class="bar" style="height:52%;"><span class="v">52</span></div>
+        <div class="bar" style="height:58%;"><span class="v">58</span></div>
+        <div class="bar" style="height:55%;"><span class="v">55</span></div>
+        <div class="bar" style="height:66%;"><span class="v">66</span></div>
+        <div class="bar" style="height:72%;"><span class="v">72</span></div>
+        <div class="bar" style="height:69%;"><span class="v">69</span></div>
+        <div class="bar" style="height:81%;"><span class="v">81</span></div>
+        <div class="bar" style="height:88%;"><span class="v">88</span></div>
+        <div class="bar" style="height:96%;"><span class="v">96</span></div>
+      </div>
+      <div class="axis"><span>Jan</span><span>Apr</span><span>Jul</span><span>Oct</span><span>Dec</span></div>
+    </div>
+    <div class="foot"><span>EditorialDiagramKit · Template 18</span><span>4 KPIs · 12-month trend</span></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kanban Board — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --rule:#e4e0d8; --muted:#8a857c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:960px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:40px;max-width:60ch;}
+  .board{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+  .col{background:#f6f4ef;border:1px solid var(--rule);padding:14px;}
+  .col h3{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px;display:flex;justify-content:space-between;}
+  .col h3 .count{color:var(--ink);}
+  .card{background:#fff;border:1px solid var(--rule);border-left:3px solid var(--ink);padding:10px 12px;margin-bottom:10px;font-size:13px;line-height:1.45;}
+  .card .meta{font-size:11px;color:var(--muted);margin-top:6px;display:flex;justify-content:space-between;}
+  .card.accent{border-left-color:#b4532a;}
+  .card.green{border-left-color:#1f6f5c;}
+  .foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+  @media(max-width:760px){.board{grid-template-columns:1fr 1fr;}}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">Kanban Board</div>
+    <h1>Sprint Board</h1>
+    <p class="lede">A snapshot of the current sprint, showing work as it moves from backlog to done.</p>
+    <div class="board">
+      <div class="col"><h3>Backlog <span class="count">3</span></h3>
+        <div class="card">Dark mode tokens<span class="meta">Design · M</span></div>
+        <div class="card">Template submission API<span class="meta">Eng · L</span></div>
+        <div class="card">Localization framework<span class="meta">Eng · M</span></div>
+      </div>
+      <div class="col"><h3>In Progress <span class="count">2</span></h3>
+        <div class="card accent">Theme token generator<span class="meta">Design · S</span></div>
+        <div class="card accent">CLI export command<span class="meta">Eng · M</span></div>
+      </div>
+      <div class="col"><h3>Review <span class="count">2</span></h3>
+        <div class="card green">Gallery search<span class="meta">Eng · S</span></div>
+        <div class="card green">Accessibility pass<span class="meta">QA · M</span></div>
+      </div>
+      <div class="col"><h3>Done <span class="count">4</span></h3>
+        <div class="card">Core template set<span class="meta">Shipped</span></div>
+        <div class="card">Copy-to-clipboard<span class="meta">Shipped</span></div>
+        <div class="card">Responsive layout<span class="meta">Shipped</span></div>
+        <div class="card">Print styles<span class="meta">Shipped</span></div>
+      </div>
+    </div>
+    <div class="foot"><span>EditorialDiagramKit · Template 14</span><span>4 columns · 11 cards</span></div>
+  </div>
+</body>
+</html>

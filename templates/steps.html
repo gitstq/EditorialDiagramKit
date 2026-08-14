@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Steps — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --accent:#b4532a; --rule:#e4e0d8; --muted:#8a857c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:900px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:44px;max-width:60ch;}
+  .steps{counter-reset:step;}
+  .step{display:grid;grid-template-columns:56px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--rule);}
+  .step:last-child{border-bottom:none;}
+  .step .marker{counter-increment:step;font-family:Georgia,"Times New Roman",serif;font-size:30px;color:var(--accent);line-height:1;}
+  .step .marker::before{content:counter(step,decimal-leading-zero);}
+  .step h3{font-family:Georgia,"Times New Roman",serif;font-size:19px;font-weight:400;margin-bottom:6px;}
+  .step p{font-size:14px;color:var(--muted);line-height:1.6;max-width:64ch;}
+  .step .hint{display:inline-block;margin-top:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">Steps</div>
+    <h1>Getting Started</h1>
+    <p class="lede">Four steps stand between you and your first editorial diagram. Each one is designed to be completed in under a minute.</p>
+    <div class="steps">
+      <div class="step"><div class="marker"></div><div><h3>Choose a template</h3><p>Browse the gallery and pick the diagram type that matches your message — a timeline for progress, a matrix for trade-offs.</p><span class="hint">Browse →</span></div></div>
+      <div class="step"><div class="marker"></div><div><h3>Open the file</h3><p>Every template is a single, self-contained HTML file. Open it in any browser; no build step, no dependencies.</p><span class="hint">Open →</span></div></div>
+      <div class="step"><div class="marker"></div><div><h3>Replace the content</h3><p>Edit the headings, labels, and copy directly in the markup. The design system keeps everything aligned.</p><span class="hint">Edit →</span></div></div>
+      <div class="step"><div class="marker"></div><div><h3>Export and share</h3><p>Print to PDF, screenshot the viewport, or paste the HTML into a doc. Ship it anywhere.</p><span class="hint">Export →</span></div></div>
+    </div>
+    <div class="foot"><span>EditorialDiagramKit · Template 05</span><span>4 steps · ~1 minute each</span></div>
+  </div>
+</body>
+</html>

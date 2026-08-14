@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Process Flow — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --accent:#3554a8; --rule:#e4e0d8; --muted:#8a857c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:960px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:44px;max-width:60ch;}
+  .flow{display:flex;align-items:stretch;gap:0;}
+  .step{flex:1;position:relative;padding:0 18px;}
+  .step .num{font-size:11px;letter-spacing:.16em;color:var(--accent);font-weight:600;margin-bottom:10px;}
+  .step .box{border:1px solid var(--rule);border-top:3px solid var(--accent);padding:18px 16px;height:100%;background:#fff;}
+  .step .box h3{font-family:Georgia,"Times New Roman",serif;font-size:17px;font-weight:400;margin-bottom:6px;}
+  .step .box p{font-size:13px;color:var(--muted);line-height:1.55;}
+  .arrow{display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:18px;padding:0 4px;flex:0 0 auto;}
+  .foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+  @media(max-width:720px){.flow{flex-direction:column;}.arrow{transform:rotate(90deg);padding:10px 0;}}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">Process Flow</div>
+    <h1>From Idea to Release</h1>
+    <p class="lede">A disciplined five-stage pipeline that carries a feature from first sketch to production, with a quality gate at every handoff.</p>
+    <div class="flow">
+      <div class="step"><div class="num">01</div><div class="box"><h3>Discover</h3><p>Gather requirements, define scope, and validate the problem against real users.</p></div></div>
+      <div class="arrow">→</div>
+      <div class="step"><div class="num">02</div><div class="box"><h3>Design</h3><p>Sketch the interaction, agree on the interface, and lock the acceptance criteria.</p></div></div>
+      <div class="arrow">→</div>
+      <div class="step"><div class="num">03</div><div class="box"><h3>Build</h3><p>Implement in small, reviewable increments with continuous integration.</p></div></div>
+      <div class="arrow">→</div>
+      <div class="step"><div class="num">04</div><div class="box"><h3>Verify</h3><p>Run automated tests, manual QA, and security review before sign-off.</p></div></div>
+      <div class="arrow">→</div>
+      <div class="step"><div class="num">05</div><div class="box"><h3>Release</h3><p>Ship to production, monitor telemetry, and close the loop with feedback.</p></div></div>
+    </div>
+    <div class="foot"><span>EditorialDiagramKit · Template 03</span><span>5 stages · quality-gated</span></div>
+  </div>
+</body>
+</html>

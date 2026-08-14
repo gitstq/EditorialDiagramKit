@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Org Chart — Editorial Diagram Kit</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --paper:#faf9f6; --accent:#8a4a8f; --rule:#e4e0d8; --muted:#8a857c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:48px 24px;}
+  .sheet{width:100%;max-width:960px;background:#fff;border:1px solid var(--rule);padding:56px;}
+  .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:34px;line-height:1.15;margin-bottom:10px;}
+  .lede{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:44px;max-width:60ch;}
+  .tree{display:flex;flex-direction:column;align-items:center;}
+  .node{border:1px solid var(--rule);border-left:3px solid var(--accent);padding:14px 22px;text-align:center;background:#fff;min-width:200px;}
+  .node .name{font-family:Georgia,"Times New Roman",serif;font-size:16px;}
+  .node .role{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:3px;}
+  .vline{width:1px;height:28px;background:var(--rule);}
+  .hline{width:100%;height:1px;background:var(--rule);margin-bottom:28px;}
+  .row{display:flex;justify-content:center;gap:28px;}
+  .row .node{min-width:170px;}
+  .foot{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12px;color:var(--muted);}
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="kicker">Org Chart</div>
+    <h1>Studio Leadership</h1>
+    <p class="lede">A deliberately flat structure: one creative lead, three discipline heads, and focused teams beneath each.</p>
+    <div class="tree">
+      <div class="node"><div class="name">Ava Chen</div><div class="role">Creative Director</div></div>
+      <div class="vline"></div>
+      <div class="hline"></div>
+      <div class="row">
+        <div style="display:flex;flex-direction:column;align-items:center;">
+          <div class="node"><div class="name">Noah Kim</div><div class="role">Design</div></div>
+          <div class="vline"></div>
+          <div class="row" style="gap:14px;">
+            <div class="node" style="min-width:140px;"><div class="name">Lia</div><div class="role">Brand</div></div>
+            <div class="node" style="min-width:140px;"><div class="name">Omar</div><div class="role">Product</div></div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;">
+          <div class="node"><div class="name">Mia Torres</div><div class="role">Engineering</div></div>
+          <div class="vline"></div>
+          <div class="row" style="gap:14px;">
+            <div class="node" style="min-width:140px;"><div class="name">Eli</div><div class="role">Frontend</div></div>
+            <div class="node" style="min-width:140px;"><div class="name">Zoe</div><div class="role">Platform</div></div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;">
+          <div class="node"><div class="name">Leo Park</div><div class="role">Growth</div></div>
+          <div class="vline"></div>
+          <div class="row" style="gap:14px;">
+            <div class="node" style="min-width:140px;"><div class="name">Ana</div><div class="role">Marketing</div></div>
+            <div class="node" style="min-width:140px;"><div class="name">Sam</div><div class="role">Partnerships</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span>EditorialDiagramKit · Template 04</span><span>1 lead · 3 heads · 6 team members</span></div>
+  </div>
+</body>
+</html>
