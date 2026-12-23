@@ -6,7 +6,7 @@
 
 [🌐 English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-*Zero dependencies · Zero external assets · 20 template types · One shared design system*
+*Zero dependencies · Zero external assets · 21 template types · One shared design system*
 
 </div>
 
@@ -14,7 +14,7 @@
 
 ## 🎉 Introduction
 
-**EditorialDiagramKit** is a curated collection of **20 editorial-grade diagram templates**, each delivered as a single, self-contained HTML file with inline CSS and SVG. It was born from a simple frustration: most diagram tools produce output that looks like *software* — cluttered, generic, and instantly forgettable. We wanted diagrams that read like **print** — clean, deliberate, and beautiful enough to publish.
+**EditorialDiagramKit** is a curated collection of **21 editorial-grade diagram templates**, each delivered as a single, self-contained HTML file with inline CSS and SVG. It was born from a simple frustration: most diagram tools produce output that looks like *software* — cluttered, generic, and instantly forgettable. We wanted diagrams that read like **print** — clean, deliberate, and beautiful enough to publish.
 
 The project is designed first and foremost for **AI coding agents** (Claude Code, Codex, and friends). Because every template is deterministic, self-contained, and trivially editable, an agent can copy a template and fill it with your content in seconds — producing a diagram that looks hand-crafted rather than machine-generated.
 
@@ -30,7 +30,7 @@ The project is designed first and foremost for **AI coding agents** (Claude Code
 - 🖼️ **Interactive gallery** — A beautiful preview page where you can browse every template, copy its source with one click, or open it full-size.
 - 🧰 **Zero-dependency CLI** — `list`, `copy`, `info`, and `serve` commands make templates scriptable and easy to integrate into any workflow.
 - 🌍 **Multi-language docs** — Full documentation in English, 简体中文, and 繁體中文.
-- ✅ **Tested** — A built-in test suite (25 checks) verifies every template is complete and self-contained.
+- ✅ **Tested** — A built-in test suite (27 checks) verifies every template is complete and self-contained.
 
 ---
 
@@ -89,7 +89,7 @@ open ./docs/timeline.html
 | Category | Templates |
 | --- | --- |
 | 🔍 **Compare** | Comparison Matrix, Feature Table, SWOT Analysis |
-| ⏱️ **Time** | Timeline, Roadmap, User Journey |
+| ⏱️ **Time** | Timeline, Roadmap, Gantt Chart, User Journey |
 | 🔀 **Flow** | Process Flow, Steps, Pipeline, Decision Tree |
 | 🏗️ **Structure** | Org Chart, Mind Map, Architecture, Kanban, Pyramid, Venn, Radial |
 | 📊 **Data** | Bubble Chart, Metrics Dashboard, Before / After |
@@ -123,7 +123,7 @@ Because templates are self-contained, agents can read, edit, and reproduce them 
 ### CLI Reference
 
 ```bash
-edk list                 # List all 20 templates by category
+edk list                 # List all 21 templates by category
 edk copy <name> [dir]    # Copy a template into a directory
 edk info <name>          # Show file size, lines, and category
 edk serve [port]         # Start the gallery preview server
@@ -160,7 +160,7 @@ Generic chart libraries optimize for *data density*. Editorial design optimizes 
 
 ### Contribution Directions
 
-- New template types (e.g., Gantt, Radar, Sankey)
+- New template types (e.g., Radar, Sankey)
 - Accessibility improvements (ARIA labels, high-contrast variants)
 - Localization of template content
 - Tooling: VS Code snippets, Figma import, etc.

@@ -70,5 +70,10 @@ const refs = [...gallery.matchAll(/templates\/([\w.-]+\.html)/g)].map(m => m[1])
 const missing = refs.filter(r => !existsSync(join(TEMPLATES_DIR, r)));
 ok(missing.length === 0, `gallery references exist (${new Set(refs).size} unique)`);
 
+// 4. Gantt is accessible and available through both entry points
+const gantt = readFileSync(join(TEMPLATES_DIR, "gantt.html"), "utf8");
+const ganttInfo = spawnSync("node", [cli, "info", "gantt"], { encoding: "utf8" });
+ok(ganttInfo.status === 0 && ganttInfo.stdout.includes("Gantt Chart") && /Category:\s+Time/.test(ganttInfo.stdout) && /file:"gantt\.html"/i.test(gallery) && /<svg[^>]+aria-label=/.test(gantt) && /EditorialDiagramKit · Template 21/.test(gantt), "Gantt Chart is integrated and labelled");
+
 console.log(`\nResult: ${passed} passed, ${failed} failed\n`);
 process.exit(failed > 0 ? 1 : 0);
