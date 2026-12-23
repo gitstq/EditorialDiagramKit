@@ -35,6 +35,7 @@ const MANIFEST = [
   { file: "swot.html", name: "SWOT Analysis", cat: "compare" },
   { file: "timeline.html", name: "Timeline", cat: "time" },
   { file: "roadmap.html", name: "Roadmap", cat: "time" },
+  { file: "gantt.html", name: "Gantt Chart", cat: "time" },
   { file: "journey.html", name: "User Journey", cat: "time" },
   { file: "process-flow.html", name: "Process Flow", cat: "flow" },
   { file: "steps.html", name: "Steps", cat: "flow" },
